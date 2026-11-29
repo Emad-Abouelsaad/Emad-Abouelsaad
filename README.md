@@ -5,7 +5,7 @@ Computer Science (Cloud Computing) student at Akademia WSB, based in Poland. I b
 ## What I work with
 
 - **Languages:** Python, JavaScript, TypeScript, Dart, C++ (Arduino), Kotlin, SQL, Bash, PowerShell
-- **Web and mobile:** React.js, Node.js, Express, Flask, Vite, Chart.js, Flutter, React Native (Expo), Jetpack Compose
+- **Web and mobile:** React.js, Node.js, Express, Flask, Vite, Chart.js, PWA (service workers, offline-first), IndexedDB (Dexie.js), Flutter, React Native (Expo), Jetpack Compose
 - **Cloud and backend:** Firebase (Firestore, Realtime Database, Authentication, Cloud Functions, Security Rules, Emulator Suite, Hosting), Azure (VMs, App Service, Functions, Cosmos DB, Data Factory), Netlify Functions (serverless), AWS basics
 - **IoT and embedded:** ESP8266, sensors, relays, I2C
 - **DevOps and testing:** Git and GitHub, GitHub Actions (CI/CD), Docker, Firebase Emulator Suite, Security Rules tests, Flutter tests, Playwright, Vitest, pytest
@@ -42,6 +42,7 @@ A Flutter and Firebase app where student clubs publish events and attendees get 
 - **Azure cloud labs:** IaaS, PaaS and serverless deployments, Cosmos DB, Data Factory pipelines
 
 **Apps and data**
+- **[AutoLog](https://github.com/Emad-Abouelsaad/autolog) ([live app](https://emad-abouelsaad.github.io/autolog/)):** offline-first PWA for car service history, document expiry dates and running costs, with reminders by date and by km. React, TypeScript and IndexedDB (Dexie.js), multi-store transactions, 23 Vitest tests and automatic deployment to GitHub Pages with GitHub Actions
 - **[Study Room Booking App](https://github.com/Emad-Abouelsaad/study-room-booking-app):** Android app in Kotlin and Jetpack Compose with Firebase Authentication, Firestore and real-time room status
 - **[React Native mobile labs](https://github.com/Emad-Abouelsaad/react-native-mobile-labs):** two Expo apps using REST APIs, GPS location, live weather and nearby places
 - **[Titanic survival prediction](https://github.com/Emad-Abouelsaad/titanic-survival-prediction):** Python, Pandas and Scikit-learn, 81% accuracy
