@@ -5,10 +5,10 @@ Computer Science (Cloud Computing) student at Akademia WSB, based in Poland. I b
 ## What I work with
 
 - **Languages:** Python, JavaScript, TypeScript, Dart, C++ (Arduino), Kotlin, SQL, Bash, PowerShell
-- **Web and mobile:** React.js, Node.js, Express, Flask, Vite, Chart.js, PWA (service workers, offline-first), IndexedDB (Dexie.js), Flutter, React Native (Expo), Jetpack Compose
+- **Web and mobile:** React.js, Node.js, Express, Socket.IO (real-time), Flask, Vite, Chart.js, PWA (service workers, offline-first, installable), IndexedDB (Dexie.js), Flutter, React Native (Expo), Jetpack Compose
 - **Cloud and backend:** Firebase (Firestore, Realtime Database, Authentication, Cloud Functions, Security Rules, Emulator Suite, Hosting), Azure (VMs, App Service, Functions, Cosmos DB, Data Factory), Netlify Functions (serverless), AWS basics
 - **IoT and embedded:** ESP8266, sensors, relays, I2C
-- **DevOps and testing:** Git and GitHub, GitHub Actions (CI/CD), Docker, Firebase Emulator Suite, Security Rules tests, Flutter tests, Playwright, Vitest, pytest
+- **DevOps and testing:** AI-assisted development (Claude Code), Git and GitHub, GitHub Actions (CI/CD), Docker, Firebase Emulator Suite, Security Rules tests, Flutter tests, Playwright, Vitest, pytest
 - **Systems and networking:** Linux, Active Directory, Azure AD, Cisco IOS, Packet Tracer, IPv4 and IPv6 addressing and subnetting, VLANs, OSPF, ACLs, switch and router security
 - **Data and ML:** Pandas, Scikit-learn, Matplotlib, PostgreSQL
 - **LLM serving:** OpenVINO Model Server, vLLM, inference benchmarking (TTFT, TPOT, throughput)
@@ -30,6 +30,17 @@ A Flutter and Firebase app where student clubs publish events and attendees get 
 - Firestore Security Rules: owner-only edits and tickets read-only for clients, proven by 21 emulator tests
 - Organiser door scanner with the camera, one-time check-in, offline-first saving
 - 74 automated tests on the Firebase Emulator Suite, GitHub Actions CI, protected main branch and reviewed pull requests
+
+**7amed Family Screw** - a real-time multiplayer card game for my family and friends (private repo).
+An online Skrew-style card game played from any phone over a link, by 2 to 6 players across Egypt, the Gulf and Europe on iPhone and Android.
+I designed the game, its rules, screens and every detail of the experience, and built it with AI-assisted development over many iterations of play-testing and feedback.
+
+- Server-authoritative game engine in TypeScript: hidden cards never leave the server, every move is validated, and each player only receives their own view of the table
+- Real-time multiplayer with Node.js and Socket.IO: 4-letter room codes and share links, reconnection to the same seat, turn timers, bots, and auto-play for players who go AFK
+- React + TypeScript client: card flights and flips with the Web Animations API, sound design with Web Audio, Arabic RTL and English, mobile-first layout tested on many screen sizes without scrolling
+- Media reactions: 29 stickers and 31 short video clips with sound, compressed for mobile data (about 200 KB each), prefetched in the background, rate-limited per player and placed so they never cover the cards
+- Security hardening: character-only join, same-origin sockets, room-code guessing limit, rate limits, Content Security Policy and security headers, dev servers bound to localhost
+- Installable PWA with its own icon, 85 automated Vitest tests (rules engine, rooms, reconnection, bots, security), 85+ commits and about 8,000 lines of TypeScript
 
 ## Other projects
 
