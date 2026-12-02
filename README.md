@@ -32,7 +32,7 @@ A Flutter and Firebase app where student clubs publish events and attendees get 
 - 74 automated tests on the Firebase Emulator Suite, GitHub Actions CI, protected main branch and reviewed pull requests
 
 **7amed Family Screw** - a real-time multiplayer card game for my family and friends (private repo).
-An online Skrew-style card game played from any phone over a link, by 2 to 6 players across Egypt, the Gulf and Europe on iPhone and Android.
+An online multiplayer card game played from any phone over a link, by 2 to 6 players across Egypt, the Gulf and Europe on iPhone and Android.
 I designed the game, its rules, screens and every detail of the experience, and built it with AI-assisted development over many iterations of play-testing and feedback.
 
 - Server-authoritative game engine in TypeScript: hidden cards never leave the server, every move is validated, and each player only receives their own view of the table
